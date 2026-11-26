@@ -9,7 +9,13 @@ I build iPhone, Android and web apps, and fix the ones that are slow or broken, 
 - [App Build](https://shahidhussain.dev/packages/app-build/): your iPhone, Android or web app, built from your designs and released.
 - [Ongoing](https://shahidhussain.dev/packages/ongoing/): updates, fixes and new features each month.
 
-Work I can show: [DropShot](https://shahidhussain.dev/work/dropshot/), a web tool for creating, localizing and exporting App Store screenshots, built end to end.
+Apps I've built ([all case studies](https://shahidhussain.dev/work/)):
+
+- [PDF Converter: Photos to PDFs](https://shahidhussain.dev/work/pdf-converter/), on the App Store since July 2025.
+- [Crypto Signals: Chart AI](https://shahidhussain.dev/work/crypto-signals-chart-ai/), on the App Store since August 2025.
+- [Ethiopian Calendar](https://shahidhussain.dev/work/ethiopian-calendar/), on Google Play: versions 1.4 to 1.6 for a client.
+- [DropShot](https://shahidhussain.dev/work/dropshot/), a web tool for creating, localizing and exporting App Store screenshots.
+- [Philatelia](https://shahidhussain.dev/work/philatelia/), [Hair Style AI](https://shahidhussain.dev/work/hair-style-ai/), and two client apps.
 
 Open source: [AdMobKit](https://github.com/shahid0/AdMobKit) (SwiftUI) and [AdmobKit for Flutter](https://github.com/shahid0/AdmobKit-flutter) for Google AdMob, [Audio Extractor](https://shahid0.github.io/audio-extractor/) (FFmpeg in WebAssembly), and [Mobile Development AI Skills](https://github.com/shahid0/mobile-development-ai-skills).
 
